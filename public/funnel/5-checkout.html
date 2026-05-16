@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Поръчка — Спокоен Сън</title>
+</head>
+<body style="margin:0;padding:0;font-family:Georgia,'Times New Roman',serif;background:#faf7f2;color:#2b2724;line-height:1.6;">
+
+<header style="background:#fff;border-bottom:1px solid #ece6dc;padding:18px 24px;">
+  <div style="max-width:960px;margin:0 auto;font-family:Georgia,serif;font-size:20px;letter-spacing:1px;color:#6b5b4f;">Спокоен&nbsp;Сън<span style="color:#b08968;">.</span></div>
+</header>
+
+<main style="max-width:960px;margin:0 auto;padding:40px 24px;">
+
+  <div style="display:flex;flex-wrap:wrap;gap:40px;">
+
+    <form action="6-blagodarim.html" method="get" style="flex:2;min-width:320px;">
+
+      <div style="font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b08968;margin-bottom:14px;">Стъпка 1 от 1 &middot; Безопасно плащане</div>
+      <h1 style="font-size:30px;line-height:1.2;margin:0 0 28px;font-weight:normal;">Завърши поръчката си</h1>
+
+      <fieldset style="border:none;padding:0;margin:0 0 28px;background:#fff;border:1px solid #ece6dc;border-radius:4px;padding:24px;">
+        <legend style="padding:0 8px;font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#6b5b4f;">Контакт</legend>
+        <label style="display:block;font-size:14px;color:#6b5b4f;margin-bottom:6px;">Е-mail</label>
+        <input type="email" name="email" required style="width:100%;box-sizing:border-box;padding:12px 14px;font-size:16px;font-family:Georgia,serif;border:1px solid #cdb79e;background:#faf7f2;border-radius:2px;margin-bottom:14px;" />
+        <label style="display:block;font-size:14px;color:#6b5b4f;margin-bottom:6px;">Телефон</label>
+        <input type="tel" name="phone" required style="width:100%;box-sizing:border-box;padding:12px 14px;font-size:16px;font-family:Georgia,serif;border:1px solid #cdb79e;background:#faf7f2;border-radius:2px;" />
+      </fieldset>
+
+      <fieldset style="border:none;padding:0;margin:0 0 28px;background:#fff;border:1px solid #ece6dc;border-radius:4px;padding:24px;">
+        <legend style="padding:0 8px;font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#6b5b4f;">Адрес за доставка</legend>
+        <div style="display:flex;gap:12px;margin-bottom:14px;">
+          <div style="flex:1;">
+            <label style="display:block;font-size:14px;color:#6b5b4f;margin-bottom:6px;">Име</label>
+            <input type="text" name="first_name" required style="width:100%;box-sizing:border-box;padding:12px 14px;font-size:16px;font-family:Georgia,serif;border:1px solid #cdb79e;background:#faf7f2;border-radius:2px;" />
+          </div>
+          <div style="flex:1;">
+            <label style="display:block;font-size:14px;color:#6b5b4f;margin-bottom:6px;">Фамилия</label>
+            <input type="text" name="last_name" required style="width:100%;box-sizing:border-box;padding:12px 14px;font-size:16px;font-family:Georgia,serif;border:1px solid #cdb79e;background:#faf7f2;border-radius:2px;" />
+          </div>
+        </div>
+        <label style="display:block;font-size:14px;color:#6b5b4f;margin-bottom:6px;">Адрес / офис на куриер</label>
+        <input type="text" name="address" required style="width:100%;box-sizing:border-box;padding:12px 14px;font-size:16px;font-family:Georgia,serif;border:1px solid #cdb79e;background:#faf7f2;border-radius:2px;margin-bottom:14px;" />
+        <div style="display:flex;gap:12px;">
+          <div style="flex:2;">
+            <label style="display:block;font-size:14px;color:#6b5b4f;margin-bottom:6px;">Град</label>
+            <input type="text" name="city" required style="width:100%;box-sizing:border-box;padding:12px 14px;font-size:16px;font-family:Georgia,serif;border:1px solid #cdb79e;background:#faf7f2;border-radius:2px;" />
+          </div>
+          <div style="flex:1;">
+            <label style="display:block;font-size:14px;color:#6b5b4f;margin-bottom:6px;">Пощ. код</label>
+            <input type="text" name="zip" required style="width:100%;box-sizing:border-box;padding:12px 14px;font-size:16px;font-family:Georgia,serif;border:1px solid #cdb79e;background:#faf7f2;border-radius:2px;" />
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset style="border:none;padding:0;margin:0 0 28px;background:#fff;border:1px solid #ece6dc;border-radius:4px;padding:24px;">
+        <legend style="padding:0 8px;font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#6b5b4f;">Метод на плащане</legend>
+        <label style="display:flex;align-items:center;padding:14px;border:1px solid #ece6dc;border-radius:2px;margin-bottom:10px;cursor:pointer;">
+          <input type="radio" name="pay" value="card" checked style="margin-right:12px;" />
+          <span style="font-size:16px;">Карта (Visa / Mastercard)</span>
+        </label>
+        <label style="display:flex;align-items:center;padding:14px;border:1px solid #ece6dc;border-radius:2px;margin-bottom:10px;cursor:pointer;">
+          <input type="radio" name="pay" value="cod" style="margin-right:12px;" />
+          <span style="font-size:16px;">Наложен платеж при доставка</span>
+        </label>
+        <label style="display:flex;align-items:center;padding:14px;border:1px solid #ece6dc;border-radius:2px;cursor:pointer;">
+          <input type="radio" name="pay" value="bank" style="margin-right:12px;" />
+          <span style="font-size:16px;">Банков превод</span>
+        </label>
+      </fieldset>
+
+      <button type="submit" style="width:100%;background:#2b2724;color:#faf7f2;border:none;padding:18px;font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;">Завърши поръчка &mdash; 79 лв.</button>
+
+      <p style="font-size:12px;color:#8a7d70;text-align:center;margin:16px 0 0;">Защитено плащане &middot; SSL &middot; Данните ти не се споделят</p>
+    </form>
+
+    <aside style="flex:1;min-width:280px;">
+      <div style="background:#fff;border:1px solid #ece6dc;border-radius:4px;padding:24px;position:sticky;top:24px;">
+        <div style="font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b08968;margin-bottom:14px;">Твоята поръчка</div>
+
+        <div style="display:flex;gap:14px;align-items:center;border-bottom:1px solid #ece6dc;padding-bottom:18px;margin-bottom:18px;">
+          <div style="width:64px;height:64px;background:linear-gradient(135deg,#e9d8c4,#a88a6f);border-radius:4px;flex-shrink:0;"></div>
+          <div style="flex:1;">
+            <div style="font-size:15px;">Калъфка „Тиха нощ"</div>
+            <div style="font-size:13px;color:#8a7d70;">22-momme &middot; Натурален</div>
+          </div>
+          <div style="font-size:15px;">79 лв.</div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;font-size:15px;color:#6b5b4f;margin-bottom:8px;">
+          <span>Междинна сума</span><span>79.00 лв.</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:15px;color:#6b5b4f;margin-bottom:8px;">
+          <span>Доставка</span><span>Безплатна</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:18px;border-top:1px solid #ece6dc;padding-top:14px;margin-top:14px;">
+          <strong>Общо</strong><strong>79.00 лв.</strong>
+        </div>
+
+        <div style="background:#f4ede1;padding:14px;border-radius:2px;margin-top:20px;font-size:13px;color:#6b5b4f;line-height:1.5;">
+          <strong style="color:#2b2724;">30 нощи пробен период.</strong><br/>
+          Ако в рамките на 30 дни не си доволна — пиши ни и възстановяваме сумата.
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+</main>
+
+<footer style="border-top:1px solid #ece6dc;margin-top:48px;padding:24px;text-align:center;font-family:Helvetica,Arial,sans-serif;font-size:12px;color:#8a7d70;letter-spacing:1px;">
+  © Спокоен Сън
+</footer>
+
+</body>
+</html>
